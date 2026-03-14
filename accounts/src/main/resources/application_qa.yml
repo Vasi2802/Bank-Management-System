@@ -1,0 +1,16 @@
+spring:
+  config:
+    activate:
+      on-profile: "qa"
+
+build:
+  version: "2.0"
+
+accounts:
+  message: "Welcome to Bank accounts related QA API's"
+  contactDetails:
+    name: "SmithaRay - QA Lead"
+    email: "smitharay@eazybank.com"
+  onCallSupport:
+    -(666)555-8989
+    -(666)777-7676
